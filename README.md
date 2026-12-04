@@ -11,7 +11,4 @@ El trabajo consiste en llevar el modelo de datos academico desde un formato desn
 - **Consultas, filtros y ordenamientos (`SELECT`, `WHERE`, `DISTINCT`, `ORDER BY`):** Recuperacion de datos con seleccion de columnas, alias (`AS`), valores unicos (`DISTINCT`), condiciones compuestas (`AND`), busqueda por patrones (`LIKE`), verificacion de valores nulos (`IS NULL`) y ordenamiento ascendente (`ASC`) y descendente (`DESC`).
 - **Actualizacion y eliminacion de datos (`UPDATE`, `DELETE`):** Modificacion de condiciones de cursada y calificaciones parciales, y eliminacion puntual de registros en `Nota_Parciales` manteniendo la consistencia de la base de datos.
 
-## Objetivo del Repositorio
-
-Servir como respaldo y material practico de implementacion SQL y manipulacion de datos sobre un modelo relacional normalizado en 3FN listo para ejecutarse y probarse en un motor SQL.
-```[cite: 6]
+<img width="330" height="70" alt="5" src="https://github.com/user-attachments/assets/2c76b450-83e9-4b1d-a0aa-622488b54f8b" />
